@@ -2,6 +2,11 @@
   "expo": {
     "name": "smartfarming",
     "slug": "smartfarming",
-    "version": "1.0.0"
+    "version": "1.0.0",
+    "extra": {
+      "eas": {
+        "projectId": "a90137f3-96ea-4ce8-9dfe-74f6efb15554"
+      }
+    }
   }
 }
